@@ -1,0 +1,68 @@
+.ct { background: var(--chalk); }
+.ct__quote { background: var(--ink); color: var(--accent); text-align: center; overflow: hidden; z-index: 1; min-height: 100vh; margin-top: -30vh; padding-top: calc(30vh + clamp(80px, 11vw, 180px)); display: flex; align-items: center; justify-content: center; }
+.ct__lift { will-change: transform; }
+.ct__q { font: 900 clamp(72px, 14vw, 260px)/.82 var(--display); text-transform: uppercase; }
+.ct__mask { display: block; overflow: hidden; padding-top: .04em; }
+.ct__in { display: block; transform-origin: left bottom; }
+.ct__by { display: block; margin-top: 34px; font: 400 13px/1 var(--mono); color: var(--chalk); opacity: .7; }
+
+.ct__main { padding-bottom: clamp(60px, 7vw, 110px); }
+.ct__say { font: 800 clamp(38px, 6.4vw, 116px)/1 var(--sans); letter-spacing: -.05em; }
+.ct__mail { position: relative; color: var(--accent); white-space: nowrap; display: inline-block; overflow: visible; }
+.ct__wave { position: absolute; left: 0; bottom: -.18em; width: 100%; height: .22em; overflow: visible; }
+.ct__wave path { fill: none; stroke: var(--tea); stroke-width: 5; stroke-linecap: round; }
+.ct__mail:hover .ct__wave { animation: wave 1.2s linear infinite; }
+@keyframes wave { to { transform: translateX(-50px); } }
+.ct__sub {
+  margin-top: clamp(22px, 3vw, 36px);
+  font: 500 clamp(18px, 1.8vw, 26px)/1.35 var(--sans); color: var(--mute);
+}
+
+.ct__grid {
+  display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 30px;
+  margin-top: clamp(60px, 7vw, 110px);
+}
+.ct__block { display: flex; flex-direction: column; gap: 4px; font-size: 15px; color: var(--mute); }
+.ct__label { font: 400 12px/1 var(--mono); color: var(--ink); margin-bottom: 12px; padding-bottom: 12px; border-bottom: 2px solid var(--ink); }
+.ct__social { justify-self: end; }
+.ct__social a {
+  display: block; font: 800 clamp(30px, 3.2vw, 48px)/1 var(--sans); letter-spacing: -.045em;
+  transition: color .3s, transform .5s var(--ease);
+}
+.ct__social a:hover { color: var(--accent); transform: translateX(-10px); }
+
+.ct__strip { background: var(--accent); color: var(--ink); overflow: hidden; padding: 14px 0; }
+.ct__track { display: flex; width: max-content; will-change: transform; }
+.ct__track > span {
+  display: inline-flex; align-items: center; gap: 18px; padding-right: 18px; white-space: nowrap;
+  font: 900 clamp(30px, 4vw, 60px)/1 var(--display); text-transform: uppercase;
+}
+.ct__track .buoy { width: .8em; height: .8em; color: var(--chalk); }
+.ct__track .buoy circle:last-child { stroke: var(--ink); }
+
+.ct__legal {
+  display: flex; justify-content: space-between; align-items: center; gap: 20px; flex-wrap: wrap;
+  padding-top: 22px; padding-bottom: 22px; font: 400 12px/1 var(--mono); color: var(--mute);
+}
+.ct__credit {
+  display: inline-flex; align-items: center; gap: 8px;
+  font: 400 12px/1 var(--mono); text-transform: uppercase; letter-spacing: .12em; color: var(--mute);
+}
+.ct__credit .buoy { width: 14px; height: 14px; color: var(--ink); flex: none; }
+.ct__credit b {
+  position: relative; display: inline-block;
+  color: var(--accent); font-weight: 700;
+}
+.ct__credit b::after {
+  content: ''; position: absolute; left: 0; right: 0; bottom: -3px; height: 1.5px;
+  background: var(--accent); transform: scaleX(0); transform-origin: left;
+  transition: transform .5s var(--ease);
+}
+.ct__credit:hover b::after { transform: scaleX(1); }
+
+@media (max-width: 760px) {
+  .ct__grid { grid-template-columns: minmax(0, 1fr); }
+  .ct__social { justify-self: start; }
+  .ct__say { font-size: 8.6vw; }
+  .ct__legal { flex-direction: column; align-items: center; text-align: center; gap: 12px; }
+}

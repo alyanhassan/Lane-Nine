@@ -1,0 +1,27 @@
+.pl {
+  position: fixed; inset: 0; z-index: 100;
+  background: var(--ink); color: var(--paper);
+  display: grid; place-items: center;
+  will-change: transform;
+}
+.pl__center {
+  display: flex; flex-direction: column; align-items: center; gap: 12px;
+  text-align: center;
+}
+.pl__mark {
+  font: 900 clamp(64px, 14vw, 220px)/.82 var(--display);
+  text-transform: uppercase; letter-spacing: -.01em; color: var(--paper);
+}
+.pl__count {
+  font: 900 clamp(32px, 4.5vw, 68px)/1 var(--display);
+  color: var(--accent); font-variant-numeric: tabular-nums;
+}
+.pl__credit {
+  position: absolute; left: var(--pad); bottom: 24px;
+  font: 400 12px/1 var(--mono); text-transform: uppercase; letter-spacing: .12em;
+  color: var(--chalk); opacity: .75;
+}
+.pl__bar {
+  position: absolute; left: 0; right: 0; bottom: 0; height: 3px;
+  background: var(--accent); transform-origin: left; transform: scaleX(0);
+}

@@ -1,0 +1,30 @@
+{
+  "name": "lane-nine",
+  "private": true,
+  "version": "1.0.0",
+  "description": "An after-dark swimming club website featuring scroll-driven choreography, liquid SVG seams, and interactive member showcases.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --port=3000 --host=0.0.0.0",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "clean": "rm -rf dist",
+    "lint": "oxlint"
+  },
+  "dependencies": {
+    "@vitejs/plugin-react": "^6.1.1",
+    "gsap": "3.15.1",
+    "lenis": "1.3.30",
+    "oxlint": "^1.97.0",
+    "react": "^19.0.1",
+    "react-dom": "^19.0.1",
+    "vite": "^8.3.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.14.0",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "typescript": "^7.0.2"
+  }
+}
